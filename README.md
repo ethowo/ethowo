@@ -1,7 +1,7 @@
 
 
   ‎                     she﹔him   𝄞݂۫     17
-      <img width="734" height="402" alt="download (45)" src="https://github.com/user-attachments/assets/618c5ed8-22fc-40e8-8d0f-377286816318" />
+      <img width="1700" height="500" alt="download (45)" src="https://github.com/user-attachments/assets/618c5ed8-22fc-40e8-8d0f-377286816318" />
 
 <!--
 **ethowo/ethowo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
