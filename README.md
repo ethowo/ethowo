@@ -1,6 +1,7 @@
 
 
   ‎                     she﹔him   𝄞݂۫     17
+         <img width="735" height="698" alt="Glitterbomb duo yuri 🌷" src="https://github.com/user-attachments/assets/db627add-4cbc-489f-957d-609dda940843" />
 
 <!--
 **ethowo/ethowo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
