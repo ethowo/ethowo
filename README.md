@@ -1,7 +1,6 @@
 
-                       ࣪   ۫𓂅  ethowo  . ⟢
-  ‎                     she﹔him   𝄞݂۫   𓈒  lesbian
-‎                          ꒰ ᩧ 𓈒 17 ⁄⁄͈ . ᴗ͈)
+
+  ‎                     she﹔him   𝄞݂۫     17
 
 <!--
 **ethowo/ethowo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
